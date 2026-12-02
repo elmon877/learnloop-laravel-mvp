@@ -21,3 +21,10 @@ Platform *peer-to-peer study matching* dan manajemen sesi mentoring kampus untuk
    - **Mahasiswa 2 (Jago Kalkulus, Butuh Pemrograman):** `budi@ubbg.ac.id` / `password`
    - **Mentor Terverifikasi (Basis Data):** `sari@ubbg.ac.id` / `password`
    - **Admin / Kaprodi:** `admin@ubbg.ac.id` / `password`
+
+
+5. menajalankan proojek ini 
+
+   Set-Location "D:\learnloop_app"
+   $env:PATH = "D:\apk\laragon\bin\php\php-8.3.30-Win32-vs16-x64;$env:PATH"
+   php artisan serve
